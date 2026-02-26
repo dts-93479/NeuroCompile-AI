@@ -1,0 +1,170 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T18:27:15.960Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 12,
+    "implemented": 12,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Add a 'Code Converter' AI feature to the workspace that allows users to convert their current code between C, Python, and Java. The feature should present a target language selector and display the converted code as mock output in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx",
+          "frontend/src/pages/WorkspacePage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx",
+          "frontend/src/pages/WorkspacePage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Add a 'Code Formatter' AI feature to the workspace that formats and cleans up the current code style and displays the formatted code in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Extend the mock AI service (frontend/src/services/mockAiService.ts) to handle all 10 new feature intents (code converter, logical problem detector, improvement suggestions, code explainer, bug fixer, code generator, unit test generator, documentation generator, complexity analyzer, code formatter), returning contextual and realistic mock responses with simulated random delays. Do not use any real API calls.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/services/mockAiService.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/services/mockAiService.ts"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Integrate all 10 new AI feature controls into the workspace UI (WorkspacePage.tsx and/or AiAssistantPanel.tsx) as clearly labeled buttons or a tabbed/grouped panel section, without removing or altering any existing workspace elements (code editor, language selector, compile button, input/output consoles, existing AI assistant, save/share, error diagnostics).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/WorkspacePage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/WorkspacePage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Add a 'Logical Problem Detector' AI feature to the workspace that analyzes the current code for logical issues and displays a realistic mock list of detected logical problems in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Add an 'Improvement Suggestions' AI feature to the workspace that analyzes the current code and displays a realistic mock list of optimization and best-practice improvement suggestions in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Add a 'Code Explainer' AI feature to the workspace that analyzes the current code and displays a realistic mock plain-language explanation of what the code does in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Add a 'Bug Fixer' AI feature to the workspace that detects bugs in the current code and displays a realistic mock fixed version of the code with a summary of changes in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Add a 'Code Generator from Description' AI feature to the workspace that accepts a natural language description input and displays realistic mock generated code in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Add a 'Unit Test Generator' AI feature to the workspace that analyzes the current code and displays realistic mock auto-generated unit tests in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Add a 'Documentation Generator' AI feature to the workspace that analyzes the current code and displays realistic mock auto-generated code documentation (e.g., docstrings, comments, README snippet) in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Add a 'Complexity Analyzer' AI feature to the workspace that analyzes the current code and displays a realistic mock analysis of time and space complexity (Big-O notation) with explanation in the output panel when executed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AiFeaturePanel.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AiAssistantPanel.tsx",
+    "frontend/src/components/AiChatMessage.tsx",
+    "frontend/src/components/AiFeaturePanel.tsx",
+    "frontend/src/components/ErrorDiagnosticsPanel.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/PricingSection.tsx",
+    "frontend/src/components/TestimonialsSection.tsx",
+    "frontend/src/pages/DashboardPage.tsx",
+    "frontend/src/pages/WorkspacePage.tsx",
+    "frontend/src/services/mockAiService.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-a-code-converter-ai-feature-to-the-workspace-that-allows-users-to-convert-their-current-code-between-c-python-and-java-the-feature-should-present-a-target-language-selector-and-display-the-converted-code-as-mock-output-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Code Converter' AI feature to the workspace that allows users to convert their current code between C, Python, and Java. The feature should present a target language selector and display the converted code as mock output in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx",
+        "frontend/src/pages/WorkspacePage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-logical-problem-detector-ai-feature-to-the-workspace-that-analyzes-the-current-code-for-logical-issues-and-displays-a-realistic-mock-list-of-detected-logical-problems-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Logical Problem Detector' AI feature to the workspace that analyzes the current code for logical issues and displays a realistic mock list of detected logical problems in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-an-improvement-suggestions-ai-feature-to-the-workspace-that-analyzes-the-current-code-and-displays-a-realistic-mock-list-of-optimization-and-best-practice-improvement-suggestions-in-the-output-panel-when-executed",
+      "featureTitle": "Add an 'Improvement Suggestions' AI feature to the workspace that analyzes the current code and displays a realistic mock list of optimization and best-practice improvement suggestions in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-code-explainer-ai-feature-to-the-workspace-that-analyzes-the-current-code-and-displays-a-realistic-mock-plain-language-explanation-of-what-the-code-does-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Code Explainer' AI feature to the workspace that analyzes the current code and displays a realistic mock plain-language explanation of what the code does in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-bug-fixer-ai-feature-to-the-workspace-that-detects-bugs-in-the-current-code-and-displays-a-realistic-mock-fixed-version-of-the-code-with-a-summary-of-changes-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Bug Fixer' AI feature to the workspace that detects bugs in the current code and displays a realistic mock fixed version of the code with a summary of changes in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-code-generator-from-description-ai-feature-to-the-workspace-that-accepts-a-natural-language-description-input-and-displays-realistic-mock-generated-code-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Code Generator from Description' AI feature to the workspace that accepts a natural language description input and displays realistic mock generated code in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-unit-test-generator-ai-feature-to-the-workspace-that-analyzes-the-current-code-and-displays-realistic-mock-auto-generated-unit-tests-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Unit Test Generator' AI feature to the workspace that analyzes the current code and displays realistic mock auto-generated unit tests in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-documentation-generator-ai-feature-to-the-workspace-that-analyzes-the-current-code-and-displays-realistic-mock-auto-generated-code-documentation-e-g-docstrings-comments-readme-snippet-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Documentation Generator' AI feature to the workspace that analyzes the current code and displays realistic mock auto-generated code documentation (e.g., docstrings, comments, README snippet) in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-complexity-analyzer-ai-feature-to-the-workspace-that-analyzes-the-current-code-and-displays-a-realistic-mock-analysis-of-time-and-space-complexity-big-o-notation-with-explanation-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Complexity Analyzer' AI feature to the workspace that analyzes the current code and displays a realistic mock analysis of time and space complexity (Big-O notation) with explanation in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-code-formatter-ai-feature-to-the-workspace-that-formats-and-cleans-up-the-current-code-style-and-displays-the-formatted-code-in-the-output-panel-when-executed",
+      "featureTitle": "Add a 'Code Formatter' AI feature to the workspace that formats and cleans up the current code style and displays the formatted code in the output panel when executed.",
+      "files": [
+        "frontend/src/components/AiFeaturePanel.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-extend-the-mock-ai-service-frontend-src-services-mockaiservice-ts-to-handle-all-10-new-feature-intents-code-converter-logical-problem-detector-improvement-suggestions-code-explainer-bug-fixer-code-generator-unit-test-generator-documentation-generator-complexity-analyzer-code-formatter-returning-contextual-and-realistic-mock-responses-with-simulated-random-delays-do-not-use-any-real-api-calls",
+      "featureTitle": "Extend the mock AI service (frontend/src/services/mockAiService.ts) to handle all 10 new feature intents (code converter, logical problem detector, improvement suggestions, code explainer, bug fixer, code generator, unit test generator, documentation generator, complexity analyzer, code formatter), returning contextual and realistic mock responses with simulated random delays. Do not use any real API calls.",
+      "files": [
+        "frontend/src/services/mockAiService.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-integrate-all-10-new-ai-feature-controls-into-the-workspace-ui-workspacepage-tsx-and-or-aiassistantpanel-tsx-as-clearly-labeled-buttons-or-a-tabbed-grouped-panel-section-without-removing-or-altering-any-existing-workspace-elements-code-editor-language-selector-compile-button-input-output-consoles-existing-ai-assistant-save-share-error-diagnostics",
+      "featureTitle": "Integrate all 10 new AI feature controls into the workspace UI (WorkspacePage.tsx and/or AiAssistantPanel.tsx) as clearly labeled buttons or a tabbed/grouped panel section, without removing or altering any existing workspace elements (code editor, language selector, compile button, input/output consoles, existing AI assistant, save/share, error diagnostics).",
+      "files": [
+        "frontend/src/pages/WorkspacePage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "http-outcalls@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

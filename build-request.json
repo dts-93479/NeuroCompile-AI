@@ -1,0 +1,243 @@
+{
+  "kind": "build_request",
+  "title": "Add 10 AI Features to NeuroCompile AI Workspace",
+  "projectName": "NeuroCompile AI",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Add a 'Code Converter' AI feature to the workspace that allows users to convert their current code between C, Python, and Java. The feature should present a target language selector and display the converted code as mock output in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Code converter into other coding languages (since it supports C, Python, Java)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Code Converter option is accessible in the workspace",
+        "User can select a target language (C, Python, Java)",
+        "Clicking convert produces a realistic mock converted code output in the output panel",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add a 'Logical Problem Detector' AI feature to the workspace that analyzes the current code for logical issues and displays a realistic mock list of detected logical problems in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "logical problem detector"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Logical Problem Detector option is accessible in the workspace",
+        "Triggering the feature displays a mock output listing identified logical issues with line references",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add an 'Improvement Suggestions' AI feature to the workspace that analyzes the current code and displays a realistic mock list of optimization and best-practice improvement suggestions in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "improvement suggestions"
+        ]
+      },
+      "acceptanceCriteria": [
+        "An Improvement Suggestions option is accessible in the workspace",
+        "Triggering the feature displays a mock output with numbered improvement suggestions",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a 'Code Explainer' AI feature to the workspace that analyzes the current code and displays a realistic mock plain-language explanation of what the code does in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "code explainer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Code Explainer option is accessible in the workspace",
+        "Triggering the feature displays a mock plain-language explanation in the output panel",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a 'Bug Fixer' AI feature to the workspace that detects bugs in the current code and displays a realistic mock fixed version of the code with a summary of changes in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "bug fixer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Bug Fixer option is accessible in the workspace",
+        "Triggering the feature displays a mock output showing the fixed code and a change summary",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add a 'Code Generator from Description' AI feature to the workspace that accepts a natural language description input and displays realistic mock generated code in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "code generator from description"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Code Generator option is accessible in the workspace with a description input field",
+        "Submitting a description displays mock generated code in the output panel",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a 'Unit Test Generator' AI feature to the workspace that analyzes the current code and displays realistic mock auto-generated unit tests in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "unit test generator"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Unit Test Generator option is accessible in the workspace",
+        "Triggering the feature displays a mock output with generated unit tests appropriate for the selected language",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Add a 'Documentation Generator' AI feature to the workspace that analyzes the current code and displays realistic mock auto-generated code documentation (e.g., docstrings, comments, README snippet) in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "documentation generator"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Documentation Generator option is accessible in the workspace",
+        "Triggering the feature displays mock documentation in the output panel",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add a 'Complexity Analyzer' AI feature to the workspace that analyzes the current code and displays a realistic mock analysis of time and space complexity (Big-O notation) with explanation in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "complexity analyzer"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Complexity Analyzer option is accessible in the workspace",
+        "Triggering the feature displays a mock Big-O complexity analysis in the output panel",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Add a 'Code Formatter' AI feature to the workspace that formats and cleans up the current code style and displays the formatted code in the output panel when executed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "code formatter"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A Code Formatter option is accessible in the workspace",
+        "Triggering the feature displays properly formatted/cleaned code in the output panel",
+        "All existing workspace elements remain intact"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Extend the mock AI service (frontend/src/services/mockAiService.ts) to handle all 10 new feature intents (code converter, logical problem detector, improvement suggestions, code explainer, bug fixer, code generator, unit test generator, documentation generator, complexity analyzer, code formatter), returning contextual and realistic mock responses with simulated random delays. Do not use any real API calls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "since my API key is not activated so give me a prompt on output panel when executed like previous model"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each of the 10 new features returns a contextually relevant mock response",
+        "Responses appear in the output panel after a short simulated delay",
+        "No real external API calls are made",
+        "Existing mock AI service functionality is preserved"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Integrate all 10 new AI feature controls into the workspace UI (WorkspacePage.tsx and/or AiAssistantPanel.tsx) as clearly labeled buttons or a tabbed/grouped panel section, without removing or altering any existing workspace elements (code editor, language selector, compile button, input/output consoles, existing AI assistant, save/share, error diagnostics).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "don't make any changes instead add what i have given you",
+          "don't miss any present elements everything should present in the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 10 new AI feature buttons/controls are visible and accessible in the workspace",
+        "All pre-existing workspace elements (editor, compiler, consoles, AI panel, etc.) remain fully functional",
+        "The workspace layout is clean and usable with the additions",
+        "Feature labels clearly match their functionality"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not remove or alter any existing website elements, components, or pages",
+    "Do not make real external API calls — all AI feature responses must use mock/simulated output",
+    "Preserve all existing routes, animations, and UI components as-is"
+  ],
+  "nonGoals": [
+    "Integrating a real AI/LLM API",
+    "Modifying the backend schema or Motoko actor",
+    "Adding new pages beyond the existing route structure",
+    "Changing the visual design, color scheme, or typography of the existing site"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
